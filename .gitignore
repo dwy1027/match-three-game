@@ -1,4 +1,19 @@
+# Build outputs
+match3
+match3_tests
+demo
 build/
 *.o
+*.obj
 *.exe
-__pycache__/
+*.out
+*.a
+*.so
+*.dylib
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
